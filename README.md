@@ -1,155 +1,149 @@
-<div align="center">
-
 # Sreemaan Shivkirth Venkatesh
 
-### Software Engineer · AI Engineer · Data Engineer
+### Software Engineer | Applied AI | Data Engineering
 
-I build backend systems, data platforms, and AI applications that make complex data useful, reliable, and traceable.
+I build software that turns complex data into useful, reliable products.
 
-**Dallas, Texas · M.S. Computer Science, Southern Methodist University (2026)**
+I'm based in Dallas, Texas, and completed my M.S. in Computer Science at Southern Methodist University in May 2026.
 
-[LinkedIn](https://www.linkedin.com/in/sreemaan-venkatesh/) &nbsp;·&nbsp; [Email me](mailto:sreemaanvenkatesh@gmail.com) &nbsp;·&nbsp; [All repositories](https://github.com/sreemaanshivkirth05?tab=repositories)
+**[LinkedIn](https://www.linkedin.com/in/sreemaan-venkatesh/) · [Email me](mailto:sreemaanvenkatesh@gmail.com) · [Explore my GitHub](https://github.com/sreemaanshivkirth05?tab=repositories)**
 
-[Projects](#selected-projects) &nbsp;·&nbsp; [Experience](#professional-experience) &nbsp;·&nbsp; [Skills](#technical-skills) &nbsp;·&nbsp; [Education](#education) &nbsp;·&nbsp; [Open source](#open-source)
-
-</div>
+[About](#about-me) · [Projects](#selected-projects) · [Experience](#experience) · [Skills](#technical-skills) · [Education](#education)
 
 ---
 
-## About
+## About me
 
-I'm a software engineer with a background in data analytics and automation. At Dynergic Group, I worked across operational systems, APIs, data reconciliation, and reporting for rental and fleet operations. I completed my master's in computer science at SMU in May 2026.
+I'm a software engineer who enjoys solving practical problems at the intersection of software, data, and artificial intelligence. My professional experience at Dynergic Group involved integrating business systems, building backend APIs, improving data quality, and automating operational reporting.
 
-I enjoy building the parts of a system that make it dependable: clear API contracts, reproducible data pipelines, access controls, tests, and AI workflows with measurable evaluations and human oversight.
+Since then, I've focused on building end-to-end applications that connect data infrastructure with intuitive products and AI workflows. I'm particularly interested in systems where results are reproducible, decisions are explainable, and AI is evaluated rather than simply assumed to work.
 
-**Open to software engineering, applied AI, data engineering, and analytics opportunities.**
+I'm open to software engineering, applied AI, data engineering, and analytics opportunities.
 
-## Engineering in numbers
+### What I do
 
-| Professional experience | AI evaluation | Data engineering |
-| :--- | :--- | :--- |
-| **5 operational areas** integrated through backend services | **80%** held-out score across 10 unseen simulated incident scenarios | **10,738** versioned SEC financial facts in CreditLake |
-| **5+ hours/week** saved through reporting automation | **120** simulated pipelines managed by Pipeline Ops Agent | **187,873** source rows processed in the e-commerce lakehouse |
+- **Software engineering:** Design APIs, backend services, databases, and full-stack applications.
+- **AI engineering:** Build agent workflows, retrieval systems, tool integrations, and evaluation frameworks with human oversight.
+- **Data engineering and analytics:** Develop reliable data pipelines, warehouses, quality checks, and analytical tools.
 
 ---
 
 ## Selected projects
 
+Five projects that best represent my engineering work — from the problem and architecture to the end product.
+
 ### [Pipeline Ops Agent](https://github.com/sreemaanshivkirth05/pipeline-ops-agent)
 
-**AI-powered incident triage, dependency tracing, and human-approved remediation.**
+**AI engineering · Agent orchestration · System reliability**
 
-An agent identifies the root cause of failures across 120 simulated data pipelines, traces downstream impact, identifies affected consumers and owners, and proposes a recovery action. Execution requires approval enforced through the workflow and database.
+Built an AI agent that investigates failures across 120 simulated data pipelines, traces dependency graphs to identify the root cause, determines downstream impact, and proposes remediation. A human must approve the action before execution.
 
-| Development evaluation | Held-out evaluation | Real-world-data scenarios |
-| :---: | :---: | :---: |
-| **100%** (25 scenarios) | **80%** (10 scenarios) | **83.3%** (12 NYC TLC scenarios) |
+**Results:** 80% on 10 unseen evaluation scenarios; 100% on 25 development scenarios. The remaining failures are documented, with regression tests and evaluation gates in CI.
 
-The held-out failures are documented in the repository rather than hidden. Automated tests and evaluation gates run in CI.
+*Python · LangGraph · MCP · A2A · PostgreSQL · Docker*
 
-`Python` · `LangGraph` · `MCP` · `A2A` · `PostgreSQL` · `Docker`
+[View project →](https://github.com/sreemaanshivkirth05/pipeline-ops-agent)
 
-[Explore the code, evaluation and limitations](https://github.com/sreemaanshivkirth05/pipeline-ops-agent)
+### [FinCredit AI](https://github.com/sreemaanshivkirth05/fincredit-ai)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/sreemaanshivkirth05/fincredit-ai"><img src="https://raw.githubusercontent.com/sreemaanshivkirth05/fincredit-ai/main/docs/screenshots/landing.png" alt="FinCredit AI landing page" width="100%"></a>
-<h3><a href="https://github.com/sreemaanshivkirth05/fincredit-ai">FinCredit AI</a></h3>
-<p>Full-stack financial research and paper-trading platform with market and SEC data, portfolios, evidence-backed AI analysis, audit records, and deterministic fallbacks.</p>
-<p><code>Next.js</code> <code>TypeScript</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>LangGraph</code></p>
-<a href="https://github.com/sreemaanshivkirth05/fincredit-ai">Repository and screenshots</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/sreemaanshivkirth05/creditlake-financial-data-platform"><img src="https://raw.githubusercontent.com/sreemaanshivkirth05/creditlake-financial-data-platform/main/demo/dashboard-desktop.jpg" alt="CreditLake financial research dashboard" width="100%"></a>
-<h3><a href="https://github.com/sreemaanshivkirth05/creditlake-financial-data-platform">CreditLake</a></h3>
-<p>Point-in-time financial data warehouse over SEC filings. Preserves amended values and publishes only after quality checks pass. Validated with 23 dbt checks and 39 Python tests.</p>
-<p><code>Python</code> <code>DuckDB</code> <code>dbt</code> <code>Airflow</code> <code>Parquet</code></p>
-<a href="https://github.com/sreemaanshivkirth05/creditlake-financial-data-platform">Repository and architecture</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/sreemaanshivkirth05/ai-data-engineer"><img src="https://raw.githubusercontent.com/sreemaanshivkirth05/ai-data-engineer/main/docs/images/cleaner-plan.png" alt="Data Quality Studio showing a proposed cleaning plan" width="100%"></a>
-<h3><a href="https://github.com/sreemaanshivkirth05/ai-data-engineer">AI Data Engineer — Data Quality Studio</a></h3>
-<p>Multi-agent platform for dataset profiling, approval-based cleaning, natural-language analytics, and pipeline architecture. Preserves original data and supports rollback. Presented at the 2026 SMU Industry Innovation Summit.</p>
-<p><code>Python</code> <code>FastAPI</code> <code>pandas</code> <code>LLMs</code> <code>RAG</code></p>
-<a href="https://github.com/sreemaanshivkirth05/ai-data-engineer">Repository and workflow</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/sreemaanshivkirth05/customer-segmentation-churn-ecommerce"><img src="https://raw.githubusercontent.com/sreemaanshivkirth05/customer-segmentation-churn-ecommerce/main/reports/figures/executive_summary.png" alt="Customer segmentation and churn executive summary" width="100%"></a>
-<h3><a href="https://github.com/sreemaanshivkirth05/customer-segmentation-churn-ecommerce">Customer Segmentation &amp; Churn</a></h3>
-<p>Analytics and machine learning pipeline over 1.07 million retail transaction lines, with leakage checks, 0.784 out-of-time ROC-AUC, and revenue-focused retention analysis.</p>
-<p><code>PostgreSQL</code> <code>Python</code> <code>scikit-learn</code> <code>Power BI</code></p>
-<a href="https://sreemaanshivkirth05.github.io/customer-segmentation-churn-ecommerce/">Live dashboard</a> · <a href="https://github.com/sreemaanshivkirth05/customer-segmentation-churn-ecommerce">Repository</a>
-</td>
-</tr>
-</table>
+**Full-stack development · AI applications · Financial technology**
 
-### More engineering work
+Built a financial research and simulated trading platform with market data, company research, portfolios, watchlists, and AI-assisted analysis. The system traces financial data back to its source and uses deterministic fallbacks when AI responses cannot be validated.
 
-| Project | What I built |
-| :--- | :--- |
-| [E-Commerce Lakehouse Pipeline](https://github.com/sreemaanshivkirth05/ecommerce-lakehouse-pipeline) | Incremental Bronze/Silver/Gold ETL with Airflow, dbt, lineage, quarantine, idempotent backfills, and S3/Snowflake-compatible configurations. |
-| [Agent Nexus AI](https://github.com/sreemaanshivkirth05/agent-nexus-ai) | In-development enterprise agent platform. Public v0.1.0 includes tenant-aware FastAPI services, authentication, PostgreSQL row-level security, and audit history. |
-| [RainUSE Nexus](https://github.com/sreemaanshivkirth05/RainUSE-Nexus) | AI-assisted geospatial prospecting. |
-| [F1 Predictor](https://github.com/sreemaanshivkirth05/f1-predictor) | Motorsport analytics and prediction. |
+**Highlights:** Five product workflows, REST APIs, historical data snapshots, authentication, and audit records.
+
+*Next.js · TypeScript · FastAPI · PostgreSQL · LangGraph*
+
+[View project →](https://github.com/sreemaanshivkirth05/fincredit-ai)
+
+### [CreditLake](https://github.com/sreemaanshivkirth05/creditlake-financial-data-platform)
+
+**Data engineering · Data warehousing · Financial analytics**
+
+Engineered a versioned financial data platform using real SEC filings. The pipeline preserves revised financial values, supports point-in-time analysis, and prevents incomplete warehouse releases from reaching the dashboard.
+
+**Results:** 10,738 financial fact versions across 89 annual periods, validated by 23 dbt checks and 39 Python tests.
+
+*Python · DuckDB · dbt · Airflow · Parquet · FastAPI*
+
+[View project →](https://github.com/sreemaanshivkirth05/creditlake-financial-data-platform)
+
+### [AI Data Engineer — Data Quality Studio](https://github.com/sreemaanshivkirth05/ai-data-engineer)
+
+**Applied AI · Data quality · Human-in-the-loop workflows**
+
+Designed a multi-agent application for dataset profiling, cleaning, analytics, and pipeline architecture. The model proposes changes, validated code executes them after approval, and the original data remains recoverable.
+
+**Highlight:** Presented the platform at the 2026 SMU Industry Innovation Summit.
+
+*Python · FastAPI · pandas · LangChain · RAG*
+
+[View project →](https://github.com/sreemaanshivkirth05/ai-data-engineer)
+
+### [Customer Segmentation & Churn Prediction](https://github.com/sreemaanshivkirth05/customer-segmentation-churn-ecommerce)
+
+**Machine learning · Business analytics · Data modeling**
+
+Built an end-to-end customer analytics pipeline to identify churn risk, segment customers, and prioritize retention efforts by revenue at risk. Reworked the modeling process to remove target leakage and validated performance on later, non-overlapping time windows.
+
+**Results:** 1.07 million retail transaction lines, 4,335 customers, and 0.784 out-of-time ROC-AUC.
+
+*Python · PostgreSQL · scikit-learn · Power BI*
+
+[View project →](https://github.com/sreemaanshivkirth05/customer-segmentation-churn-ecommerce) · [Open live dashboard →](https://sreemaanshivkirth05.github.io/customer-segmentation-churn-ecommerce/)
+
+[Explore all my repositories →](https://github.com/sreemaanshivkirth05?tab=repositories)
 
 ---
 
-## Professional experience
+## Experience
 
-### Dynergic Group — Software engineering & data analytics
+### Dynergic Group
 
-*June 2023 – July 2024 · India*
+**Software engineering & data analytics** · June 2023 – July 2024
 
-- Built Python and FastAPI REST services connecting rental, billing, dispatch, customer and fleet systems; containerized services with Docker for AWS.
-- Reconciled data from rental, CRM and GPS telematics systems into consistent reporting datasets with SQL.
-- Partnered with operations and finance to establish KPI definitions and maintain reporting for utilization, revenue, invoicing, downtime and service activity.
-- Automated recurring reporting and data preparation, reducing manual effort by at least five hours per week.
+- Built REST services connecting five operational areas: rental, billing, dispatch, customer, and fleet.
+- Reconciled data from ERP, CRM, and GPS telematics systems into consistent reporting datasets.
+- Worked with operations and finance teams to develop KPI definitions and maintain business reporting.
+- Automated recurring data preparation and reporting, saving at least five hours of manual effort each week.
 
-### Dynergic Group — Internship
+**Internship** · January 2023 – May 2023
 
-*January 2023 – May 2023 · India*
-
-- Developed reusable Python and SQL validation utilities and tested REST endpoints and database integrations.
-- Resolved schema mismatches, duplicates, missing values and other data-quality issues across operational datasets.
+- Developed reusable data validation utilities and tested REST endpoints and database integrations.
+- Resolved schema mismatches, duplicates, and missing values across operational datasets.
 
 ## Technical skills
 
-| Focus | Technologies |
+| Area | Technologies |
 | :--- | :--- |
-| Software development | Python, TypeScript, JavaScript, Java, SQL, Bash, React, Next.js, FastAPI, REST, Node.js |
-| Applied AI | OpenAI API, LangGraph, LangChain, RAG, MCP, tool calling, structured outputs, evaluation, human-in-the-loop |
-| Data engineering | Apache Spark, Airflow, dbt, Kafka, ETL/ELT, Parquet, pandas, data modeling, schema validation |
-| Databases & analytics | PostgreSQL, DuckDB, Snowflake, MySQL, Power BI, Excel, scikit-learn |
-| Cloud & reliability | AWS, Docker, GitHub Actions, CI/CD, Linux, pytest, API testing, integration testing |
+| Languages | Python, TypeScript, JavaScript, Java, SQL, Bash |
+| Backend & frontend | FastAPI, REST APIs, React, Next.js, Node.js, PostgreSQL |
+| AI engineering | LangGraph, LangChain, MCP, OpenAI API, RAG, tool calling, evaluations |
+| Data engineering | Apache Spark, Airflow, dbt, Kafka, DuckDB, Snowflake, Parquet |
+| Cloud & testing | AWS, Docker, Git, GitHub Actions, Linux, pytest, CI/CD |
+| Analytics & ML | Power BI, Excel, pandas, NumPy, scikit-learn |
 
 ## Education
 
 **Southern Methodist University — Lyle School of Engineering**  
-Master of Science in Computer Science · Dallas, Texas · May 2026
+M.S. in Computer Science · Dallas, Texas · May 2026
 
 **Sri Krishna Arts and Science College**  
-Bachelor of Science in Computer Science · May 2023
+B.S. in Computer Science · India · May 2023
 
 **Certification:** IBM Artificial Intelligence Fundamentals · October 2025
 
 ## Open source
 
-I work on real issues in open-source Python projects, investigate root causes, and write regression tests.
+I enjoy investigating real software bugs and contributing fixes and regression tests to open-source projects.
 
-- [pins-python — PR #368](https://github.com/rstudio/pins-python/pull/368)
-- [Open3D-ML — PR #701](https://github.com/isl-org/Open3D-ML/pull/701)
+- [pins-python — Pull request #368](https://github.com/rstudio/pins-python/pull/368)
+- [Open3D-ML — Pull request #701](https://github.com/isl-org/Open3D-ML/pull/701)
 
 ---
 
-<div align="center">
+## Let's connect
 
-### Let's connect
+I'm interested in building software that solves real problems, and I'm always happy to connect with engineers, recruiters, and people working on interesting projects.
 
-I'm interested in building dependable software, data systems, and applied AI products with teams solving practical problems.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/sreemaan-venkatesh/) &nbsp;·&nbsp; [Send an email](mailto:sreemaanvenkatesh@gmail.com)
-
-</div>
+**[LinkedIn](https://www.linkedin.com/in/sreemaan-venkatesh/) · [sreemaanvenkatesh@gmail.com](mailto:sreemaanvenkatesh@gmail.com)**
