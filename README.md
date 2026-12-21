@@ -1,7 +1,7 @@
-# Hi, I'm Sreemaan 👋
+# Hi, I'm Sreemaan 
 
 **Software Engineer · Applied AI · Data Engineering**  
-📍 Dallas, TX &nbsp;|&nbsp; 🎓 M.S. Computer Science, Southern Methodist University
+ Dallas, TX &nbsp;|&nbsp;  M.S. Computer Science, Southern Methodist University
 
 ---
 
@@ -13,7 +13,7 @@ I build agent workflows, financial research applications, and reliable data plat
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Category | Tools |
 |---|---|
@@ -26,7 +26,7 @@ I build agent workflows, financial research applications, and reliable data plat
 
 ---
 
-## 📂 Featured Projects
+##  Featured Projects
 
 | Project | Tools | Highlight |
 |---|---|---|
@@ -40,7 +40,7 @@ I build agent workflows, financial research applications, and reliable data plat
 
 ---
 
-## 💼 Experience
+##  Experience
 
 **Dynergic Group · Software Engineering & Data Analytics**  
 June 2023 – July 2024
@@ -55,19 +55,19 @@ June 2023 – July 2024
 
 ---
 
-## 🎓 Education
+##  Education
 
 - **M.S. Computer Science** · Southern Methodist University · May 2026
 - **B.S. Computer Science** · Sri Krishna Arts and Science College · May 2023
 
-## 🌐 Open Source
+##  Open Source
 
 - [pins-python — PR #368](https://github.com/rstudio/pins-python/pull/368)
 - [Open3D-ML — PR #701](https://github.com/isl-org/Open3D-ML/pull/701)
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sreemaan%20Venkatesh-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/sreemaan-venkatesh/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sreemaanvenkatesh@gmail.com)
